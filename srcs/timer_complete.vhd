@@ -154,12 +154,6 @@ begin
                 -- Starts config module
                 start_config <= '1';
                 
-                -- Sends initial values to config module
-                csec_ini_config <= (others => '0');
-                sec_ini_config  <= (others => '0');
-                min_ini_config  <= (others => '0');
-                hour_ini_config <= (others => '0'); 
-                
                 -- Sends config digits to displays
                 csec_next <= csec_config;
                 sec_next <= sec_config;
